@@ -43,7 +43,6 @@ nav a {
     font-size: 30px;
 }
 /* hero hp */
-
 .hero {
     width: 85%;
     margin: 60px auto;
@@ -368,7 +367,7 @@ footer {
     max-width: 700px;
     font-size: 20px;
 }
-/* HOVER transitions */
+/* ALL HOVER transitions */
 .button {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
@@ -476,4 +475,157 @@ nav a:hover {
     color: red;
     font-size: 12px;
     margin-left: 5px;
+}
+/* FOR MOBILE */
+@media (max-width: 700px) {
+    /* nav */
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .logo {
+        font-size: 35px;
+    }
+    nav {
+        gap: 25px;
+    }
+    nav a {
+        font-size: 20px;
+    }
+    /* herohp */
+    .hero {
+        width: 90%;
+        margin: 30px auto;
+        padding: 30px 10px;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .hero-text {
+        text-align: center;
+    }
+    h1 {
+        font-size: 65px;
+    }
+    h1 span {
+        font-size: 35px;
+        margin-top: 20px;
+    }
+    .reach-out-button {
+        width: 100%;
+        max-width: 300px;
+        margin-top: 35px;
+    }
+    .hero-photo {
+        width: 90%;
+    }
+    /* intro */
+    .intro {
+        padding: 60px 8%;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .intro-photo {
+        width: 85%;
+    }
+    .intro-text-content {
+        max-width: 100%;
+    }
+    .intro h2 {
+        font-size: 40px;
+    }
+    .intro-description {
+        font-size: 18px;
+    }
+    /* hpcards */
+    .cards {
+        padding: 60px 7%;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .card {
+        min-height: 320px;
+        padding: 25px;
+    }
+    .card h2 {
+        font-size: 40px;
+    }
+    .card p {
+        font-size: 18px;
+    }
+    /* CONTACT PREVIEW */
+    .contact-preview {
+        padding: 60px 7%;
+    }
+    .contact-preview h2 {
+        font-size: 45px;
+    }
+    /* aboutpage */
+    .about-page {
+        width: 90%;
+        margin: 30px auto;
+        padding: 30px 0;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .about-photo {
+        width: 80%;
+    }
+    .about-content {
+        max-width: 100%;
+    }
+    .about-content h1 {
+        font-size: 60px;
+    }
+    .about-content p:not(.small-title) {
+        font-size: 18px;
+    }
+    /* workpage */
+    .work-page {
+        width: 90%;
+        margin: 30px auto;
+    }
+    .work-heading {
+        padding: 40px 0;
+    }
+    .work-heading h1 {
+        font-size: 60px;
+    }
+    .work-item {
+        padding: 30px 0;
+        grid-template-columns: 50px 1fr;
+        gap: 15px;
+    }
+    .work-item h2 {
+        font-size: 35px;
+    }
+    .work-item p {
+        font-size: 18px;
+    }
+    /* contactpage */
+    .contact-page {
+        width: 90%;
+        margin: 30px auto;
+        padding: 30px 0;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .contact-heading h1 {
+        font-size: 65px;
+    }
+    .contact-heading p:not(.small-title) {
+        font-size: 18px;
+    }
+    .contact-form {
+        padding: 25px;
+    }
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 16px;
+    }
+    /* buttons */
+    .button {
+        width: 100%;
+        max-width: 300px;
+    }
 }

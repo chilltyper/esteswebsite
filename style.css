@@ -369,31 +369,43 @@ footer {
 }
 /* ALL HOVER transitions */
 .button {
-    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.3s ease;
 }
 
 .button:hover {
     background: #8056d6;
     color: #f8f2e8;
     transform: translateY(-3px);
+    box-shadow: 4px 4px 0 #29233d;
 }
 
 nav a {
-    transition: color 0.2s ease;
+    transition: color 0.2s ease, text-decoration 0.3s ease;
     font-weight: 400;
 }
 
 nav a:hover {
     color: #8056d6;
     font-weight: 700;
+    text-decoration: underline;
 }
 
 .logo {
-    transition: color 0.2s ease;
+    transition: color 0.2s ease, font-size 0.2s ease;
 }
 
 .logo:hover {
     color: #8056d6;
+    font-size: 53px;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 7px 7px 0 #29233d;
 }
 
 .contact-button {
@@ -476,6 +488,17 @@ nav a:hover {
     font-size: 12px;
     margin-left: 5px;
 }
+
+.work-item {
+    transition: padding-left 0.25s ease;
+}
+
+.work-item:hover {
+    padding-left: 30px;
+}
+
+/*_______________________________________________________________*/
+
 /* FOR MOBILE */
 @media (max-width: 700px) {
     /* nav */
@@ -629,3 +652,18 @@ nav a:hover {
         max-width: 300px;
     }
 }
+/* transition into page*/
+main {
+    animation: pageFade 0.5s ease;
+}
+@keyframes pageFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#nl-badge-frame { display: none !important; }

@@ -650,6 +650,7 @@ nav a:hover {
     .button {
         width: 100%;
         max-width: 300px;
+        font-family: "News Cycle", "Courier Prime", sans-serif;
     }
 }
 /* transition into page*/

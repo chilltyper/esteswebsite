@@ -28,20 +28,17 @@
                 </p>
             </div>
             <div class="contact-form">
-                <form action="https://docs.google.com/forms/d/e/1FAIpQLSeA6tfyy7iO0ZbMUqt1sr4FnS1AwuExxtBgBOK4ESKaHIZyFg/formResponse"
-                    method="POST"
-                    target="_blank">
-                    <label for="name">Name<span class="required">*required</span></label>
-                    <input type="text" id="name" name="entry.1319702691" required>
-                    <label for="email">Email<span class="required">*required</span></label>
-                    <input type="email" id="email" name="entry.1056605875" required>
-                    <label for="subject">Subject<span class="required">*required</span></label>
-                    <input type="text" id="subject" name="entry.2094719429" required>
-                    <label for="message">Message<span class="required">*required</span></label>
-                    <textarea id="message" name="entry.504958139" required></textarea>
-                    <button type="submit" class="button">
-                        Send Message
-                    </button>
+                <form name="contact" method="POST" data-netlify="true">
+                    <input type="hidden" name="subject" value="New contact form submission">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="message-subject" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <button type="submit" class="button">Send Message</button>
                 </form>
             </div>
         </section>
